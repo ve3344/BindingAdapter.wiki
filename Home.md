@@ -153,12 +153,12 @@ adapter.isVisible = false //隐藏
 
 由于使用itemView.visibility = View.GONE 控制item隐藏仍然占用布局空间，因此提供了isGone拓展属性来替代需要隐藏item的情况
 
-- itemBinding.isGone 控制Item显示和隐藏
+- isGone 控制Item显示和隐藏
 
 ```kotlin
 val adapter = BindingAdapter<ItemBean, ItemBinding>(ItemBinding::inflate) { position, item ->
     //itemBinding.itemView.visibility = View.GONE 此方式仍然占用空间
-    itemBinding.isGone = item.title.isEmpty()
+    isGone = item.title.isEmpty()
 }
 
 ```
